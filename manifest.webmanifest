@@ -1,0 +1,45 @@
+{
+  "name": "ML Quest · Machine Learning",
+  "short_name": "ML Quest",
+  "description": "BICS 4340 machine learning lessons, practice and labs",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#132d2a",
+  "background_color": "#f8f9f6",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lab guides",
+      "url": "./#labs"
+    },
+    {
+      "name": "Practice",
+      "url": "./#practice"
+    },
+    {
+      "name": "Glossary",
+      "url": "./#glossary"
+    }
+  ]
+}
